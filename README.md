@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/ydvyashva/CODEX/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/ydvyashva/CODEX/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2000-reverse-prefix-of-word](https://github.com/ydvyashva/CODEX/tree/master/2000-reverse-prefix-of-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2490-circular-sentence](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2490-circular-sentence) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Sliding Window
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1000-minimum-cost-to-merge-stones](https://github.com/ydvyashva/CODEX/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1406-stone-game-iii](https://github.com/ydvyashva/CODEX/tree/master/1406-stone-game-iii) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ydvyashva/CODEX/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3665-twisted-mirror-path-count) |
 ## Prefix Sum
