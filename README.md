@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0097-interleaving-string](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/ydvyashva/CODEX/tree/master/0118-pascals-triangle) |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0010-regular-expression-matching) |
 | [0024-swap-nodes-in-pairs](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0024-swap-nodes-in-pairs) |
 | [0060-permutation-sequence](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0143-reorder-list) |
