@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/1552-magnetic-force-between-two-balls) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2104-sum-of-subarray-ranges](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2256-minimum-average-difference) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/ydvyashva/CODEX/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/ydvyashva/CODEX/tree/master/0962-maximum-width-ramp) |
 | [2000-reverse-prefix-of-word](https://github.com/ydvyashva/CODEX/tree/master/2000-reverse-prefix-of-word) |
+| [2104-sum-of-subarray-ranges](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0739-daily-temperatures](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/0739-daily-temperatures) |
 | [0962-maximum-width-ramp](https://github.com/ydvyashva/CODEX/tree/master/0962-maximum-width-ramp) |
+| [2104-sum-of-subarray-ranges](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2104-sum-of-subarray-ranges) |
 ## Recursion
 |  |
 | ------- |
