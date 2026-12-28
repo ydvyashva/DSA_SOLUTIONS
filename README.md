@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3665-twisted-mirror-path-count) |
 | [3731-find-missing-elements](https://github.com/ydvyashva/CODEX/tree/master/3731-find-missing-elements) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1000-minimum-cost-to-merge-stones](https://github.com/ydvyashva/CODEX/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1004-max-consecutive-ones-iii](https://github.com/ydvyashva/CODEX/tree/master/1004-max-consecutive-ones-iii) |
 | [2256-minimum-average-difference](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ydvyashva/DSA_SOLUTIONS/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
